@@ -1,0 +1,41 @@
+- Tugas Analisis 2
+lawan harus berupa objek hero, bukan hanya nama, 
+agar program bisa mengurangi HP lawan. Kalau Cuma nama 
+(String), program ngga tau HP nya berapa dan ngga bisa 
+diubah atau dikurangi. Kalau objek hero, program tau 
+semua datanya dari Nama, Hp, Power, dll, jadi bisa 
+diserang dan HP nya bisa berkurang
+
+ - Tugas Analisis 3
+Error apa yang muncul?
+Walaupun saat membuat objek kita sudah mengirim nama "Eudora", error tetap muncul karena:
+Atribut name, hp, dan attack_power dibuat di constructor (__init__) milik class Hero
+Saat super() dihapus, constructor Hero tidak dijalankan
+Akibatnya, object Mage tidak memiliki atribut name, hp, dan attack_power
+Ketika method info() mencoba mengakses self.name, Python tidak menemukannya sehingga terjadi error
+
+peran Fungsi Super()
+Fungsi super() digunakan untuk:
+Memanggil constructor milik class Induk (Hero)
+Menghubungkan data dari class Anak (Mage) ke class Induk
+Memastikan atribut dasar seperti name, hp, dan attack_power tetap dibuat
+Dengan super(), class Mage bisa:
+Menggunakan semua atribut dan method dari Hero
+Menambahkan atribut baru seperti mana dan skill khusus
+
+- Tugas Analisis 4
+Nilai HP tetap muncul meskipun __hp itu private karena private bukan dikunci total namun hanya diganti namanya secara internal supaya tidak mudah diakses dari luar
+
+Nilai HP akan menjadi -100, namun bisa berbahaya karena tidak adaa lagi validasi yang bisa membatassi nilainya
+
+- Tugas Analisis 5
+Jika class Hero dihapus, maka akan error karena class hero belum lengkap karena beum membuat method yang dijanjikan
+
+Jika GameUnit dibuat object maka akan error karena gameunit adalah abstract
+
+- Tugas Analisis 6
+apakah program berjalan lancar? Ya
+Keunutngan Polymorphism -> Bisa menambah karakter baru tanpa ubah sistem lama, tidak perlu edit bagian looping, tidak perlu tambah if else baru
+
+Apa yang terjadi jika nama method diubah?
+akan muncul error karena semua child class harus  punya method dengan nama yang sama persis dengan parent

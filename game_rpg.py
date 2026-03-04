@@ -51,9 +51,9 @@ class Mage(Hero):
             print(f"{self.name} gagal skill! Mana tidak cukup.")
 
 
-# -------------------------
+
 # POLYMORPHISM DI SINI
-# -------------------------
+
 
 hero1 = Hero("Layla", 500, 15)
 hero2 = Mage("Eudora", 300, 20, 100)
